@@ -206,7 +206,12 @@
 
     <button class="custom-button1" onclick="let el = document.getElementById('circle'); el.style.display = (el.style.display === 'none') ? 'block' : 'none';
 
-    drawingToggle = !drawingToggle;
+    if(drawingToggle === false){
+    drawingToggle = true;
+    }
+    else if(drawingToggle === true){
+    drawingToggle = false;
+    }
     erasingToggle = false;
     
     "></button>
@@ -215,8 +220,13 @@
 
     <button class="custom-button2" onclick="let el = document.getElementById('circle'); el.style.display = 'none';
 
-    drawingToggle = !drawingToggle;
-    erasingToggle = drawingToggle;
+    if(erasingToggle === false){
+    drawingToggle = true;
+    erasingToggle = true;
+    }
+    else if(erasingToggle === true){
+    drawingToggle = false;
+    }
     
     "></button>
 
